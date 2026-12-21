@@ -1,0 +1,7 @@
+<div class="product-card">
+    <h3>
+        <a href="{% url 'products:detail' product.id %}">{{ product.name }}</a>
+    </h3>
+    <p>Ціна: {{ product.price }}</p>
+    <p>Кількість: {{ product.quantity }}</p>
+</div>
